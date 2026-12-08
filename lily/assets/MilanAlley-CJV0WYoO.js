@@ -1,4 +1,4 @@
-import{c as e}from"./index-HrbqlVxp.js";import{E as t,F as n,J as r,L as i,Mn as a,On as o,P as s,Qt as c,V as l,Y as u,a as d,cn as f,et as p,h as m,i as h,kn as g,lt as _,nt as v,ot as y,pn as b,pt as x,q as S,r as C,s as w,u as T,un as E,ut as D}from"./three.core-CY6ybwAq.js";import{d as O,u as k}from"./StageBotanical-pP2Sn81q.js";var A=`
+import{c as e}from"./index-ks90WOtH.js";import{E as t,F as n,J as r,L as i,Mn as a,On as o,P as s,Qt as c,V as l,Y as u,a as d,cn as f,et as p,h as m,i as h,kn as g,lt as _,nt as v,ot as y,pn as b,pt as x,q as S,r as C,s as w,u as T,un as E,ut as D}from"./three.core-CY6ybwAq.js";import{d as O,u as k}from"./StageBotanical-BvklkQ7b.js";var A=`
 precision highp float;
 precision highp int;
 precision highp sampler2D;
