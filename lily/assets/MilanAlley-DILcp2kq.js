@@ -1,4 +1,4 @@
-import{c as e}from"./index-BfHzcEWw.js";import{$ as t,Bn as n,K as r,Q as i,R as a,Un as o,V as s,a as c,at as l,c as u,dt as d,et as f,f as p,gn as m,gt as h,ht as g,i as _,in as v,k as y,mn as b,st as x,v as S,xn as C,yt as w,z as T,zn as E}from"./three.core-efHVjuzq.js";import{h as D,m as O}from"./StageBotanical-CC65FYQr.js";import{t as k}from"./BufferGeometryUtils-wIgqRXnR.js";var A=`
+import{c as e}from"./index-DrOGQLPa.js";import{$ as t,Bn as n,K as r,Q as i,R as a,Un as o,V as s,a as c,at as l,c as u,dt as d,et as f,f as p,gn as m,gt as h,ht as g,i as _,in as v,k as y,mn as b,st as x,v as S,xn as C,yt as w,z as T,zn as E}from"./three.core-efHVjuzq.js";import{h as D,m as O}from"./StageBotanical-BLvstHVO.js";import{t as k}from"./BufferGeometryUtils-wIgqRXnR.js";var A=`
 precision highp float;
 precision highp int;
 precision highp sampler2D;
